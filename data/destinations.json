@@ -1,0 +1,235 @@
+[
+  {
+    "name": "Goa, India",
+    "mood": [
+      "beach",
+      "relax"
+    ],
+    "cost": "medium",
+    "bestMonths": [
+      "Nov",
+      "Dec",
+      "Jan",
+      "Feb"
+    ],
+    "duration": [
+      "weekend",
+      "1-2 weeks"
+    ],
+    "ideas": [
+      "Sunset at Cabo de Rama",
+      "Fontainhas heritage walk",
+      "Kayak at Chapora backwaters"
+    ]
+  },
+  {
+    "name": "Rishikesh, India",
+    "mood": [
+      "adventure",
+      "spiritual"
+    ],
+    "cost": "low",
+    "bestMonths": [
+      "Oct",
+      "Nov",
+      "Feb",
+      "Mar"
+    ],
+    "duration": [
+      "weekend",
+      "1 week"
+    ],
+    "ideas": [
+      "Morning Ganga aarti",
+      "White-water rafting (seasonal)",
+      "Beatles Ashram murals"
+    ]
+  },
+  {
+    "name": "Udaipur, India",
+    "mood": [
+      "culture",
+      "romantic"
+    ],
+    "cost": "medium",
+    "bestMonths": [
+      "Nov",
+      "Dec",
+      "Jan",
+      "Feb"
+    ],
+    "duration": [
+      "weekend",
+      "1 week"
+    ],
+    "ideas": [
+      "Sunset boat on Lake Pichola",
+      "City Palace night tour",
+      "Monsoon Palace viewpoint"
+    ]
+  },
+  {
+    "name": "Bali, Indonesia",
+    "mood": [
+      "beach",
+      "nature",
+      "wellness"
+    ],
+    "cost": "medium",
+    "bestMonths": [
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "duration": [
+      "1-2 weeks"
+    ],
+    "ideas": [
+      "Tegalalang sunrise",
+      "Canggu cafe-hopping",
+      "Uluwatu cliff temple"
+    ]
+  },
+  {
+    "name": "Dubai, UAE",
+    "mood": [
+      "luxury",
+      "shopping",
+      "family"
+    ],
+    "cost": "high",
+    "bestMonths": [
+      "Nov",
+      "Dec",
+      "Jan",
+      "Feb",
+      "Mar"
+    ],
+    "duration": [
+      "weekend",
+      "1 week"
+    ],
+    "ideas": [
+      "Old Dubai abra ride",
+      "Desert safari",
+      "Top of Burj Khalifa"
+    ]
+  },
+  {
+    "name": "Kerala Backwaters",
+    "mood": [
+      "relax",
+      "nature"
+    ],
+    "cost": "medium",
+    "bestMonths": [
+      "Nov",
+      "Dec",
+      "Jan",
+      "Feb"
+    ],
+    "duration": [
+      "1 week"
+    ],
+    "ideas": [
+      "Alleppey houseboat",
+      "Athirappilly waterfalls",
+      "Kumarakom bird sanctuary"
+    ]
+  },
+  {
+    "name": "Himachal (Manali)",
+    "mood": [
+      "mountains",
+      "adventure"
+    ],
+    "cost": "low",
+    "bestMonths": [
+      "Apr",
+      "May",
+      "Jun",
+      "Sep",
+      "Oct"
+    ],
+    "duration": [
+      "weekend",
+      "1 week"
+    ],
+    "ideas": [
+      "Solang Valley paragliding",
+      "Old Manali cafes",
+      "Jogini Falls hike"
+    ]
+  },
+  {
+    "name": "Thailand (Phuket)",
+    "mood": [
+      "beach",
+      "party",
+      "family"
+    ],
+    "cost": "medium",
+    "bestMonths": [
+      "Dec",
+      "Jan",
+      "Feb",
+      "Mar"
+    ],
+    "duration": [
+      "1 week"
+    ],
+    "ideas": [
+      "Island-hopping to Phi Phi",
+      "Big Buddha viewpoint",
+      "Night markets"
+    ]
+  },
+  {
+    "name": "Andaman Islands",
+    "mood": [
+      "beach",
+      "diving"
+    ],
+    "cost": "high",
+    "bestMonths": [
+      "Nov",
+      "Dec",
+      "Jan",
+      "Feb",
+      "Mar"
+    ],
+    "duration": [
+      "1 week"
+    ],
+    "ideas": [
+      "Radhanagar Beach",
+      "Scuba at Havelock",
+      "Bioluminescence kayaking"
+    ]
+  },
+  {
+    "name": "Leh-Ladakh",
+    "mood": [
+      "adventure",
+      "mountains",
+      "roadtrip"
+    ],
+    "cost": "medium",
+    "bestMonths": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep"
+    ],
+    "duration": [
+      "1-2 weeks"
+    ],
+    "ideas": [
+      "Pangong Tso",
+      "Nubra Valley dunes",
+      "Shanti Stupa sunset"
+    ]
+  }
+]

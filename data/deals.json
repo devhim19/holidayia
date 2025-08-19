@@ -1,0 +1,30 @@
+[
+  {
+    "title": "Flight sale: Delhi \u2192 Bali (roundtrip)",
+    "price": "\u20b924,999",
+    "validTill": "2025-09-30",
+    "url": "https://www.skyscanner.net/transport/flights/del/dps/?associateid=AFFILIATE_ID",
+    "note": "Sample affiliate deep link; replace AFFILIATE_ID"
+  },
+  {
+    "title": "Hotel: Udaipur Lakeside Boutique",
+    "price": "\u20b93,200/night",
+    "validTill": "2025-12-31",
+    "url": "https://www.booking.com/?aid=AFFILIATE_ID",
+    "note": "Replace with your Booking.com AID"
+  },
+  {
+    "title": "Activities: Dubai Desert Safari",
+    "price": "\u20b95,499",
+    "validTill": "2026-01-31",
+    "url": "https://www.viator.com/?pid=AFFILIATE_ID",
+    "note": "Replace with Viator/Klook affiliate params"
+  },
+  {
+    "title": "Travel insurance 10% off",
+    "price": "Varies",
+    "validTill": "2026-03-31",
+    "url": "https://www.policybazaar.com/?utm_aff=AFFILIATE_ID",
+    "note": "Replace with your affiliate tag"
+  }
+]
